@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuTecho - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Franja superior con título y menú -->
+  <header class="header">
+
+    <!-- Este es el titulo principal-->
+    <h1 class="titulo">TuTecho</h1>
+    <nav class="menu">
+      <ul>
+        <!--cada li es una opcion al menu-->
+        <!--showZonas(event, '...' activa el menu desplegable)-->
+        <!--goTo ('...html') redirige a la pagina correspondiente-->
+        <li class="menu-item" onmouseover="showZonas(event,'alquileres')" onclick="goTo('alquileres.html')">Alquileres</li>
+        <li class="menu-item" onmouseover="showZonas(event,'anticretico')" onclick="goTo('anticretico.html')">Anticrético</li>
+        <li class="menu-item" onmouseover="showZonas(event, 'tiendas')" onclick="goTo('tiendas.html')">Tiendas y Locales</li>
+        <li class="menu-item" onmouseover="showZonas(event, 'casas')" onclick="goTo('casas.html')">Casas en Venta</li>
+      </ul>
+    </nav>
+    <div class="botones-superior">
+      <button class="btn invisible" onclick="goTo('login.html')">Iniciar Sesión</button>
+      <button class="btn invisible" onclick="goTo('registro.html')">Registrar</button>
+    </div>
+  </header>
+
+  <!-- imagen dentro del contenido-->
+  <section class="seccion-banner">
+    <img src="img/img.1.jpg" alt="Casa destacada" class="banner-img">
+    <div class="texto-banner">
+      <h2>Encuentra tu nuevo hogar</h2>
+      <p>Explora alquileres, anticreticos y ventas con un solo click</p>
+    </div>
+  </section>
+
+  <!-- boton inferior izquierda-->
+  <button class="btn btn-config" onclick="openConfig()">⚙️</button>
+
+  <!-- Botón empezar (inferior derecha) -->
+  <button class="btn invisible btn-empezar" onclick="startFree()">Empezar</button>
+
+  <!-- Zona desplegable ejemplo (hover menú) -->
+  <div id="zonas-dropdown" class="zonas-dropdown">
+    <!-- JS rellenará las zonas según la categoría -->
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
